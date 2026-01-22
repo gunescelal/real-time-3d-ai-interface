@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CELAL 3D TAKİP - Stealth AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="ui-layer">
+    <h1>sistem</h1>
+
+    <div class="status-box">
+        <div class="label">Aktif Form</div>
+        <div id="shapeText" class="value">BEKLEMEDE</div>
+    </div>
+
+    <div class="status-box">
+        <div class="label">AI Takip</div>
+        <div id="handStatus" class="value">SİSTEM UYKUDA</div>
+    </div>
+
+    <div class="video-box">
+        <video id="webcam" autoplay playsinline></video>
+    </div>
+
+    <button id="startBtn">SİSTEMİ UYANDIR</button>
+</div>
+
+<div id="canvas-container"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils"></script>
+
+<script src="src/core.js"></script>
+<script src="src/particles.js"></script>
+<script src="src/handTracker.js"></script>
+<script src="src/main.js"></script>
+
+</body>
+</html>

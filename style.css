@@ -1,0 +1,99 @@
+:root {
+    --primary: #00ffff;
+    --accent: #ff0055;
+    --bg: #000;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background: var(--bg);
+    font-family: 'Inter', sans-serif;
+}
+
+/* UI PANEL */
+#ui-layer {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid rgba(0,255,255,0.2);
+    width: 280px;
+    z-index: 10;
+    backdrop-filter: blur(15px);
+}
+
+h1 {
+    font-size: 1.4rem;
+    margin: 0 0 15px;
+    text-align: center;
+    background: linear-gradient(90deg, var(--primary), #fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.status-box {
+    background: rgba(255,255,255,0.03);
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.label {
+    font-size: 0.7rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-top: 4px;
+}
+
+/* VIDEO PANEL (GÖRÜNMEZ KAMERA) */
+.video-box {
+    width: 100%;
+    height: 160px;
+    background: #080808;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-box::after {
+    content: "AI SENSOR ACTIVE";
+    color: #333;
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+}
+
+/* ASIL KRİTİK SATIRLAR */
+#webcam {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#startBtn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: var(--primary);
+    border: none;
+    color: #000;
+    font-weight: 800;
+    border-radius: 12px;
+    cursor: pointer;
+}
